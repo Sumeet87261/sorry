@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Apology ❤️</title>
+<style>
+  :root { --rose:#e85d75; --ink:#422b35; --cream:#fff8f5; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; display:grid; place-items:center; padding:28px 16px;
+    font-family: Georgia, 'Times New Roman', serif; color:var(--ink);
+    background: radial-gradient(circle at top left,#ffe0e5,transparent 42%),
+                linear-gradient(135deg,#fff8f5,#fbeaf0);
+  }
+  .card {
+    width:min(720px,100%); padding:clamp(28px,6vw,58px); text-align:center;
+    background:rgba(255,255,255,.86); border:1px solid #f5d5dc; border-radius:28px;
+    box-shadow:0 24px 70px rgba(132,57,80,.13); position:relative; overflow:hidden;
+  }
+  .heart { font-size:42px; animation:pulse 1.7s infinite; display:inline-block; }
+  h1 { font-size:clamp(2.2rem,7vw,4rem); line-height:1.05; margin:14px 0; color:#b93f5b; }
+  .subtitle { color:#9a6876; font-style:italic; font-size:1.08rem; }
+  .message { font-family:Arial,sans-serif; font-size:1.04rem; line-height:1.85; margin:30px auto; max-width:570px; }
+  .quote { color:#b34460; font-family:Georgia,serif; font-size:1.3rem; font-style:italic; margin:28px 0; }
+  .future { margin-top:34px; padding:25px; border-radius:20px; background:#fff1f3; text-align:left; }
+  .future h2 { color:#b93f5b; text-align:center; margin:0 0 18px; font-size:1.55rem; }
+  .future p { font-family:Arial,sans-serif; line-height:1.75; margin:10px 0; }
+  .promise { margin-top:28px; font-family:Arial,sans-serif; line-height:1.8; }
+  button {
+    margin-top:25px; border:0; border-radius:999px; padding:14px 25px; cursor:pointer;
+    color:white; background:linear-gradient(90deg,#d94e6b,#ed8192); font-size:1rem;
+    box-shadow:0 8px 22px #e9a0ad66; transition:transform .2s;
+  }
+  button:hover { transform:translateY(-2px); }
+  #reply { display:none; margin-top:18px; color:#b34460; font-style:italic; }
+  .signature { margin-top:35px; font-size:1.25rem; color:#b34460; }
+  .tiny { margin-top:26px; color:#b58a95; font: .8rem Arial,sans-serif; }
+  @keyframes pulse { 50% { transform:scale(1.13); } }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="heart">❤️</div>
+  <p class="subtitle">A message from my heart</p>
+  <h1>I'm truly sorry.</h1>
+  <p class="subtitle">Please read this with the love I mean every word with.</p>
+
+  <section class="message">
+    <p>I'm really sorry for the words I typed. I made a mistake, and I understand how hurtful and confusing that sentence must have felt. I meant to say <strong>“I can't imagine myself without you”</strong> — but I typed the exact opposite. It was a mistake, not what I feel about us.</p>
+    <p>I never wanted to make you doubt your place in my life. You matter to me, and I'm sorry that my careless typing made you feel otherwise. I don't expect one message to erase how it made you feel; I want to listen, understand, and make it right.</p>
+  </section>
+
+<button onclick="document.getElementById('reply').style.display='block'; this.textContent='Sending you a big hug ❤️';">
+    One more thing…
+  </button>
+  <p id="reply">Whenever you're ready, I'd love to talk, listen, and make things better. No pressure — just love. ❤️</p>
+
+  <p class="signature">I'm sorry, and I love you. ❤️</p>
+  <p class="tiny">Made with love, and a very sincere apology.</p>
+</main>
+</body>
+</html>
